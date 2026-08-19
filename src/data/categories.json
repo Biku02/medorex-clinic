@@ -1,0 +1,10 @@
+[
+  { "id": "cat-1", "name": "Pain Relief", "icon": "Pill", "count": 42 },
+  { "id": "cat-2", "name": "Vitamins & Supplements", "icon": "Sparkles", "count": 68 },
+  { "id": "cat-3", "name": "Diabetes Care", "icon": "Droplet", "count": 25 },
+  { "id": "cat-4", "name": "Heart Care", "icon": "HeartPulse", "count": 30 },
+  { "id": "cat-5", "name": "Skin Care", "icon": "Sun", "count": 37 },
+  { "id": "cat-6", "name": "Baby & Mother Care", "icon": "Baby", "count": 21 },
+  { "id": "cat-7", "name": "Ayurveda", "icon": "Leaf", "count": 18 },
+  { "id": "cat-8", "name": "Devices", "icon": "Stethoscope", "count": 14 }
+]

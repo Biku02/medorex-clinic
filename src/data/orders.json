@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ORD-78341",
+    "date": "2026-07-28",
+    "status": "Delivered",
+    "items": [
+      { "medicineId": "med-001", "name": "Paracetamol 650mg", "qty": 2, "price": 45, "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=200" },
+      { "medicineId": "med-002", "name": "Vitamin D3 60K", "qty": 1, "price": 89, "image": "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?w=200" }
+    ],
+    "total": 179,
+    "deliveryAddress": "204, Palm Residency, Indiranagar, Bengaluru - 560038",
+    "timeline": [
+      { "label": "Order Confirmed", "date": "2026-07-28 09:12 AM", "done": true },
+      { "label": "Packed", "date": "2026-07-28 11:40 AM", "done": true },
+      { "label": "Out for Delivery", "date": "2026-07-28 02:15 PM", "done": true },
+      { "label": "Delivered", "date": "2026-07-28 05:02 PM", "done": true }
+    ],
+    "deliveryAgent": { "name": "Vikas Kumar", "phone": "+91 98450 12345", "rating": 4.8 }
+  },
+  {
+    "id": "ORD-78402",
+    "date": "2026-08-01",
+    "status": "Out for Delivery",
+    "items": [
+      { "medicineId": "med-004", "name": "Ecosprin 75mg", "qty": 1, "price": 32, "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=200" }
+    ],
+    "total": 32,
+    "deliveryAddress": "204, Palm Residency, Indiranagar, Bengaluru - 560038",
+    "timeline": [
+      { "label": "Order Confirmed", "date": "2026-08-01 10:00 AM", "done": true },
+      { "label": "Packed", "date": "2026-08-01 12:20 PM", "done": true },
+      { "label": "Out for Delivery", "date": "2026-08-01 03:00 PM", "done": true },
+      { "label": "Delivered", "date": "Expected today, 6:00 PM", "done": false }
+    ],
+    "deliveryAgent": { "name": "Ramesh Yadav", "phone": "+91 98450 67890", "rating": 4.6 }
+  }
+]

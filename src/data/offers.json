@@ -1,0 +1,5 @@
+[
+  { "id": "o1", "title": "Flat 25% Off", "subtitle": "On your first medicine order", "code": "MEDOREX25" },
+  { "id": "o2", "title": "Free Consultation", "subtitle": "With any Full Body Checkup package", "code": "FREECONSULT" },
+  { "id": "o3", "title": "Up to 40% Off", "subtitle": "On Vitamins & Supplements", "code": "VITA40" }
+]

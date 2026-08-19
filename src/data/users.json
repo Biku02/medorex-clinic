@@ -1,0 +1,13 @@
+[
+  {
+    "id": "user-001",
+    "fullName": "Rohit Sharma",
+    "phone": "9876543210",
+    "email": "rohit.sharma@example.com",
+    "avatar": "https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=200",
+    "addresses": [
+      { "id": "addr-1", "label": "Home", "line": "204, Palm Residency, Indiranagar", "city": "Bengaluru", "state": "Karnataka", "pincode": "560038", "isDefault": true },
+      { "id": "addr-2", "label": "Office", "line": "5th Floor, Silver Tech Park, Outer Ring Road", "city": "Bengaluru", "state": "Karnataka", "pincode": "560103", "isDefault": false }
+    ]
+  }
+]

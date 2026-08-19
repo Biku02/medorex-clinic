@@ -1,0 +1,26 @@
+[
+  {
+    "id": "APT-5521",
+    "doctorId": "doc-001",
+    "doctorName": "Dr. Arjun Mehta",
+    "specialization": "General Physician",
+    "date": "2026-08-05",
+    "time": "10:30 AM",
+    "mode": "Online",
+    "status": "Upcoming",
+    "patientName": "Rohit Sharma",
+    "reason": "Recurring fever and cold"
+  },
+  {
+    "id": "APT-5498",
+    "doctorId": "doc-004",
+    "doctorName": "Dr. Ritu Sharma",
+    "specialization": "Gynecologist",
+    "date": "2026-07-20",
+    "time": "04:00 PM",
+    "mode": "Clinic Visit",
+    "status": "Completed",
+    "patientName": "Rohit Sharma",
+    "reason": "Routine checkup"
+  }
+]
